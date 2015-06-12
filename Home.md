@@ -1,0 +1,1 @@
+- [Configuration](Configuration): How to configure Imposter for Fiddler
