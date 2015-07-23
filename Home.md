@@ -1,1 +1,3 @@
 - [Configuration](Configuration): How to configure Imposter for Fiddler
+- [Debugging](Debugging): Having issues with Imposter? Take a look here first.
+- [Tips for use with Dynamics CRM](DynamicsCRMTips): Tips and tricks for those of you using the extension to develop front end customizations to the Dynamics CRM platform
