@@ -1,5 +1,5 @@
 ### Not sure which file is being swapped out?
-Try adding a custom column to the Web Sessions view of Fiddler for the `Response Header` of `x-imposter`. You can see Telerik's excellent documentation on how to add a column here: (http://docs.telerik.com/fiddler/Observe-Traffic/Tasks/ConfigureColumns#add-custom-columns)[http://docs.telerik.com/fiddler/Observe-Traffic/Tasks/ConfigureColumns#add-custom-columns]. The `x-imposter` header is attached to every request that is successfully matched and swapped for a local file. The header contains the path of the file that was used to replace the requested file.
+Try adding a custom column to the Web Sessions view of Fiddler for the `Response Header` of `x-imposter`. You can see Telerik's excellent documentation on how to add a column here: [Configure Columns > Add Custom Columns](http://docs.telerik.com/fiddler/Observe-Traffic/Tasks/ConfigureColumns#add-custom-columns). The `x-imposter` header is attached to every request that is successfully matched and swapped for a local file. The header contains the path of the file that was used to replace the requested file.
 
 ### Not seeing your file be requested?
 This usually happens when your file is being cached. You can disable your browser cache to alleviate this concern.
