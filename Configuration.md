@@ -12,3 +12,5 @@
 4. **Port:** The port the proxy is to run on.
 5. **Decrypt HTTPS Traffic:** Will install a certificate created by Fiddler to decrypt traffic over HTTPS.
 6. **Overrides:** A listing of specific hard coded fallbacks for when a requested resource is unable to be located. Very helpful for hot swapping minified for unminified files for debugging.
+  a. **Remote File:** The name of the file to be matched, or any unique part of the path to a specific file being requested by your browser. Example: `imposter.js` or `/dist/imposter.js`.
+  b. **Local File:** Full path to the local file on your disk the requested file will be swapped out for.
